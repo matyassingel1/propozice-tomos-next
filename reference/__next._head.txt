@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[40592,["/propozice-tomos-next/_next/static/chunks/0xm5uo5_b2o2b.js","/propozice-tomos-next/_next/static/chunks/0z7u4orfi394v.js"],"ViewportBoundary"]
+3:I[40592,["/propozice-tomos-next/_next/static/chunks/0xm5uo5_b2o2b.js","/propozice-tomos-next/_next/static/chunks/0z7u4orfi394v.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tiskárna Tomos a.s. — tisk, obaly, kartonáž od roku 1992"}],["$","meta","1",{"name":"description","content":"Tiskárna Tomos a.s., Praha 4. Offset tisk, kartonáž, plastové obaly, vazby knih. Reference: Národní muzeum, Vodafone, Schwarzkopf. Zal. 1992."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"cDQD4ZaUhAnYaZwRe3_hj"}
